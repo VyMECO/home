@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VyMECO creates, grows and sells businesses.">
+  <title>VyMECO</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #242a28;
+      background: #f7f7f3;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      line-height: 1.65;
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 32px 0;
+      border-bottom: 1px solid #dcded8;
+    }
+
+    .logo {
+      color: #242a28;
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.06em;
+      text-decoration: none;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 100px 0;
+      font-size: clamp(2.75rem, 6vw, 5rem);
+      font-weight: 400;
+      letter-spacing: -0.055em;
+      line-height: 1.08;
+    }
+
+    .panels {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      padding: 48px 0 100px;
+      border-top: 1px solid #dcded8;
+    }
+
+    h2 {
+      margin: 0 0 32px;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .letter {
+      max-width: 470px;
+      color: #505854;
+    }
+
+    .letter p { margin: 0 0 1.3em; }
+
+    .signature {
+      color: #242a28;
+      font-weight: 700;
+    }
+
+    .signature span {
+      display: block;
+      color: #747b76;
+      font-size: 0.875rem;
+      font-weight: 400;
+    }
+
+    .sector {
+      padding: 0 0 24px;
+      margin: 0 0 24px;
+      border-bottom: 1px solid #dcded8;
+    }
+
+    .sector:last-child { margin-bottom: 0; }
+
+    h3 {
+      margin: 0 0 12px;
+      color: #747b76;
+      font-size: 0.875rem;
+      font-weight: 400;
+    }
+
+    ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 24px;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    .sector a {
+      color: #242a28;
+      text-decoration-color: #a4aea7;
+      text-underline-offset: 4px;
+    }
+
+    a:hover { color: #527662; }
+    a:focus-visible { outline: 2px solid #527662; outline-offset: 4px; }
+
+    @media (max-width: 700px) {
+      h1 { margin: 72px 0; }
+      .panels { grid-template-columns: 1fr; gap: 48px; padding-bottom: 64px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a class="logo" href="/" aria-label="VyMECO home">VyMECO</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>We create, grow and sell businesses</h1>
+
+    <div class="panels">
+      <section aria-labelledby="letter-heading">
+        <h2 id="letter-heading">A letter from our founder</h2>
+        <div class="letter">
+          <p>Dear friends,</p>
+          <p>At VyMECO, we believe that great businesses start with useful ideas. We create and grow companies that help people do their work and serve their communities.</p>
+          <p>Our focus is simple: build with purpose, keep learning, and create lasting value.</p>
+          <p>Thank you for being part of the journey.</p>
+          <p class="signature">Leandro D. Sardi<span>Founder, VyMECO</span></p>
+        </div>
+      </section>
+
+      <section aria-labelledby="businesses-heading">
+        <h2 id="businesses-heading">Our businesses</h2>
+        <div class="sector">
+          <h3>For Agencies</h3>
+          <ul>
+            <li><a href="https://connectionsphere.com">ConnectionSphere</a></li>
+            <li><a href="https://grantribu.com">GranTribu</a></li>
+          </ul>
+        </div>
+        <div class="sector">
+          <h3>For Educators</h3>
+          <ul>
+            <li><a href="https://donramon.xyz">DonRamon</a></li>
+          </ul>
+        </div>
+        <div class="sector">
+          <h3>For Developers</h3>
+          <ul>
+            <li><a href="https://github.com/leandrosardi/pampa">Pampa</a></li>
+            <li><a href="https://github.com/leandrosardi/blackops">BlackOps</a></li>
+            <li><a href="https://github.com/leandrosardi/my.saas">MySaaS</a></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
